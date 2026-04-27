@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Vendor (if using composer in PHP)
+vendor/
+
+# XAMPP / temp
+xampp/
+tmp/
+
+# IDE files
+.vscode/
