@@ -1,0 +1,55 @@
+# Blood Bank Management System
+
+A web-based Blood Bank Management System developed using PHP, MySQL, HTML, CSS, and JavaScript.
+
+## Features
+
+- User registration and login
+- Blood donor registration
+- Donor profile management
+- Search donors by blood group
+- View available blood donors
+- Blood request management
+- Request received management
+- Contact and enquiry management
+- Admin login and management
+- Blood group management
+- Responsive web interface
+
+## Technologies Used
+
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+## Database
+
+The project uses MySQL as the database.
+
+Database name:
+
+`bbdms`
+
+The SQL database file is available in the `SQL File` folder.
+
+## Project Structure
+
+```text
+bbdms/
+├── admin/
+├── css/
+├── fonts/
+├── images/
+├── includes/
+├── js/
+├── index.php
+├── login.php
+├── sign-up.php
+├── donor-list.php
+├── search-donor.php
+├── profile.php
+├── request-received.php
+└── logout.php
